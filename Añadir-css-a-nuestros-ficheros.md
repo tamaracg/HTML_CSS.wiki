@@ -1,6 +1,6 @@
 # **Añadir css a nuestros ficheros**
 
-**# Primera forma que no se debe de utilizar**
+** Primera forma que no se debe de utilizar**
 ```html
  <!doctype html>
 <html>
@@ -12,7 +12,7 @@ Hola Mundo
 </body>
 </html>
 
-Segunda forma que se utiliza en raras ocasiones, cuando nuestra web es de una sola página.
+**Segunda forma que se utiliza en raras ocasiones, cuando nuestra web es de una sola página.**
 
 ```html
 <!doctype html>
