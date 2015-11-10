@@ -11,7 +11,7 @@
 Hola Mundo
 </body>
 </html>
-
+```
 **Segunda forma que se utiliza en raras ocasiones, cuando nuestra web es de una sola página.**
 
 ```html
@@ -26,7 +26,7 @@ Hola Mundo
 Hola Mundo
 </body>
 </html>
-
+```
  3ª forma
 Uso correcto para incrustar CSS
 
