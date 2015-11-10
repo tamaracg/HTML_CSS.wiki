@@ -1,6 +1,6 @@
 
 
-**Primera forma que no se debe de utilizar**
+**1ª forma que no se debe de utilizar**
 ```html
  <!doctype html>
 <html>
@@ -12,7 +12,7 @@ Hola Mundo
 </body>
 </html>
 ```
-**Segunda forma que se utiliza en raras ocasiones, cuando nuestra web es de una sola página.**
+**2ª forma que se utiliza en raras ocasiones, cuando nuestra web es de una sola página.**
 
 ```html
 <!doctype html>
@@ -27,7 +27,7 @@ Hola Mundo
 </body>
 </html>
 ```
-Tercera forma, uso correcto para incrustar css
+3ª forma, uso correcto para incrustar css
 ```html
 
 <!doctype html>
