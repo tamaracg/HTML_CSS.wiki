@@ -1,13 +1,9 @@
 # **Añadir css a nuestros ficheros**
-```css
 
-  **1ª forma**
-
-NO debe usarse
-
-<!doctype html>
+Primera forma que no se debe de utilizar
+```html
+ <!doctype html>
 <html>
-
 <head>
 <title>Page Title</title>
 </head>
@@ -16,9 +12,7 @@ Hola Mundo
 </body>
 </html>
 
-
- 2ª forma
-Se usa en raras ocasiones, cuando nuestra web consta de una sola página.
+```html
 
 
 <!doctype html>
