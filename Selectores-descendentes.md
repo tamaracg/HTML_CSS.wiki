@@ -7,8 +7,8 @@ h3 em { color:white; background-color: black}
 ```
 Ejercicio:
 
-Crear un título en rojo
-un párrafo en azul (clase azul)
-otro párrafo en azul (clase azul) y texto emfatizado
-otro párrafo con texto enfatizado
+1. Crear un título en rojo
+1. un párrafo en azul (clase azul)
+1. otro párrafo en azul (clase azul) y texto emfatizado
+1. otro párrafo con texto enfatizado
 
