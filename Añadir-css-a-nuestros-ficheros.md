@@ -22,7 +22,7 @@ Hola Mundo
 <title>Page Title</title>
 <style>body {color: red;}</style>
 </head>
-
+<body>
 Hola Mundo
 </body>
 </html>
