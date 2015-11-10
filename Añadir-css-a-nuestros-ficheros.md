@@ -12,9 +12,9 @@ Hola Mundo
 </body>
 </html>
 
+Segunda forma que se utiliza en raras ocasiones, cuando nuestra web es de una sola página.
+
 ```html
-
-
 <!doctype html>
 <html>
 
