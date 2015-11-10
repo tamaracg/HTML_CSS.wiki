@@ -1,4 +1,4 @@
- **# Añadir css a nuestros ficheros**
+ **Añadir css a nuestros ficheros**
 
 **Primera forma que no se debe de utilizar**
 ```html
@@ -27,8 +27,8 @@ Hola Mundo
 </body>
 </html>
 ```
- 3ª forma
-Uso correcto para incrustar CSS
+Tercera forma, uso correcto para incrustar css
+```html
 
 <!doctype html>
 <html>
@@ -41,3 +41,4 @@ Uso correcto para incrustar CSS
 Hola Mundo
 </body>
 </html>
+```
