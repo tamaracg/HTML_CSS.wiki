@@ -27,7 +27,7 @@ Hola Mundo
 </body>
 </html>
 ```
-3ª forma, uso correcto para incrustar css
+**3ª forma, uso correcto para incrustar css**
 ```html
 
 <!doctype html>
