@@ -1,6 +1,6 @@
 # **Añadir css a nuestros ficheros**
 
-**Primera forma que no se debe de utilizar**
+**# Primera forma que no se debe de utilizar**
 ```html
  <!doctype html>
 <html>
