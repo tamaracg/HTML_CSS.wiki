@@ -1,6 +1,6 @@
 
 
-# **1ª forma que no se debe de utilizar**
+ **1ª forma que no se debe de utilizar**
 ```html
  <!doctype html>
 <html>
