@@ -4,9 +4,9 @@
 
 <b> : es para poner nuestro texto en negrita
 Ejemplo:
-<b>"esto es una prueba" </b>
+<b>esto es una prueba </b>
 
-cite
+cite: se usa para frases cortas
 
 code
 
