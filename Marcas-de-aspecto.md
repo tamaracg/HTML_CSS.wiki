@@ -21,7 +21,7 @@ kbd:  para indicar el texto a ingresar por parte del usuario      **ejemplo**: <
 
 mark: representa un texto resaltado                          **ejemplo**: <mark> hola </mark>
 
-q: se usa para insertar la cita de una linea          **ejemplo**: <q>la musica descargada<q>wwww.vevo.es<q/>es ilegal</p>
+q: se usa para insertar la cita de una linea          **ejemplo**: la musica descargada<q>wwww.vevo.es<q/>es ilegal
 
 samp: para representar textos de programas.           **ejemplo**:<samp> D:>discolocal </samp>
 
