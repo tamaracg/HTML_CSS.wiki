@@ -1,7 +1,7 @@
 # Tipos de marcas de aspecto
 
 
-<b> : es para poner nuestro texto en negrita
+b : es para poner nuestro texto en negrita
 Ejemplo:
 <b>esto es una prueba </b>
 
