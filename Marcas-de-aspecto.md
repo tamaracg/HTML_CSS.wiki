@@ -1,11 +1,11 @@
 # Tipos de marcas de aspecto
 
-```
+```html
 
 <b> : es para poner nuestro texto en negrita
 Ejemplo:
 <b>"esto es una prueba" </b>
-
+```
 cite
 
 code
