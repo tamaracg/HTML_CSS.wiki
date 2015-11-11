@@ -1,12 +1,11 @@
 # Tipos de marcas de aspecto
 
-```
 
 <b> : es para poner nuestro texto en negrita
 Ejemplo:
 <b>esto es una prueba </b>
 
-cite: se usa para frases cortas
+cite: se usa para frases cortas, citas...
 
 code
 
