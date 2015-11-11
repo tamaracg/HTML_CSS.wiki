@@ -15,7 +15,7 @@ em: para enfatizar o resaltar palabras, párrafos...       Ejemplo: <em> Simpati
 
 i: para poner texto en cursiva   Ejemplo: <i> Hola </i>
 
-ins: señala el texto donde se ha insertado un documento        Ejemplo: <ins>hola</ins>
+ins: señala el texto donde se ha insertado un documento        Ejemplo: <ins><b>esto es una prueba </b></ins>
 
 kbd:  para indicar el texto a ingresar por parte del usuario    Ejemplo: <kbd> aqui</kbd>
 
