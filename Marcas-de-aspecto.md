@@ -1,6 +1,6 @@
 # Tipos de marcas de aspecto
 
-```html
+```
 
 <b> : es para poner nuestro texto en negrita
 Ejemplo:
