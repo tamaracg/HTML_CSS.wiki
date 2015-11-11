@@ -1,29 +1,27 @@
 # Tipos de marcas de aspecto
 
 
-b : es para poner nuestro texto en negrita
-Ejemplo:
-<b>esto es una prueba </b>
+b : es para poner nuestro texto en negrita.       Ejemplo: <b>esto es una prueba </b>
 
-cite: se usa para frases cortas, citas...
+cite: se usa para frases cortas, citas...        Ejemplo: <cite> erase una vez </cite>
 
-code
+code: encierra un código de ejemplo (normalmente letra pequeña)
 
-del
+del:indica que un texto se ha eliminado.     Ejemplo: <del> buenas noches </del>
 
-dfn
+dfn: Encierra una definición. El texto dentro de este comando se formatea como una definición. 
 
-em
+em: para enfatizar o resaltar palabras, párrafos...       Ejemplo: <em> Simpatico </em>
 
-i
+i: para poner texto en cursiva   Ejemplo: <i> Hola </i>
 
-ins
+ins: señala el texto donde se ha insertado un documento        Ejemplo: <ins>hola</ins>
 
-kbd
+kbd:  para indicar el texto a ingresar por parte del usuario    Ejemplo: <kbd> aqui</kbd>
 
 mark
 
-q
+q: se usa para insertar la cita de una linea        Ejemplo: la musica descargada<q>wwww.vevo.es<q/>es ilegal.
 
 samp
 
