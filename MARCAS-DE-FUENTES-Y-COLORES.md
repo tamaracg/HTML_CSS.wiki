@@ -1,5 +1,5 @@
 **COLORES**  
-
+```
 
 Nombre del color	Código RGB
 
