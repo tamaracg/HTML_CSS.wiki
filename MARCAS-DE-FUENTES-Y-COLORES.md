@@ -5,3 +5,11 @@
 
 
 **MARCAS DE FUENTES**
+
+Las típicas fuentes utilizadas en **serif** en html son: 
+Georgia, Palatino, Linotype, Book Antiqua, Times New Roman, Garamond, Rockwell, Bodoni.
+
+Las más utilizadas de **sans serif** son: 
+Arial, Verdana, Tahoma, Helvetica, Impact, Lucida Sans Unicode...
+
+
