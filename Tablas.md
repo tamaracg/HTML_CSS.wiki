@@ -1,13 +1,5 @@
 **Tablas**
-
-<!doctype html>
-<html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<title>Document</title>
-</head>
-<body>
-	<table>
+<table>
 		<tr>
 			<td>
 			<img src="http://androidzone.org/wp-content/uploads/2015/09/google_logo.jpg" alt=" imagen google" width="150" >
@@ -30,6 +22,5 @@
 	
 	</table>
 	
-</body>
-</html>
-```
+
+
