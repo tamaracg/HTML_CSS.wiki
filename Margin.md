@@ -1,2 +1,3 @@
-#Como hacer margin:
+#Como hacer margin: 
+Margin es la separación que hay entre imagenes, celdas (cajas)...
 ```html
