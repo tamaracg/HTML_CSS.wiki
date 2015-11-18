@@ -26,10 +26,10 @@
 </html>
 ```
 **O bien tambien podemos simplificarlo con:** 
-```html
+```
 
 #estilo {padding: 10px 20px 5px 5px;}
-```
+
 **Para dar los distintas anchuras o sangrías pueden ser:**
 * 1- padding top.
 * 2- padding right.
