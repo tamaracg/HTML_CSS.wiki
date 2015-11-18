@@ -29,7 +29,7 @@
 	
 </body>
 </html>
-```
+
 **Tipos de bordes:**
 1. border-top.
 2. border-right.
