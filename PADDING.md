@@ -25,7 +25,8 @@
 </body>
 </html>
 ```
-O bien tambien podemos simplificarlo con: 
+**O bien tambien podemos simplificarlo con:** 
 ```html
 
 padding: 10px 20px 5px 5px;
+```
