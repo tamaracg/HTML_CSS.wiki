@@ -30,3 +30,8 @@
 </body>
 </html>
 ```
+**Tipos de bordes:**
+1. border-top.
+2. border-right.
+3. border-left.
+4. border-bottom.
