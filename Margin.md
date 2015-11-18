@@ -37,7 +37,7 @@ Ejemplo:
 </body>
 </html>
 
-Tipos de margin: 
+**Tipos de margin:** 
 1. margin top.
 2. margin right.
 3. margin left.
