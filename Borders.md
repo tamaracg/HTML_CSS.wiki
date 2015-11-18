@@ -1,5 +1,6 @@
 # Estructura para crear bordes:
 El border es el borde de la caja.
+
 Ejemplo:
 ```html
 
