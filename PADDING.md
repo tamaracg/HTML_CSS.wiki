@@ -28,5 +28,5 @@
 **O bien tambien podemos simplificarlo con:** 
 ```html
 
-padding: 10px 20px 5px 5px;
+p {padding: 10px 20px 5px 5px;}
 ```
