@@ -28,7 +28,7 @@
 **O bien tambien podemos simplificarlo con:** 
 ```html
 
-p{padding: 10px 20px 5px 5px;}
+padding: {10px 20px 5px 5px;}
 ```
 
 **Para dar los distintas anchuras o sangrías pueden ser:**
