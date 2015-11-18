@@ -1,4 +1,5 @@
 # Para crear padding
+El padding es el fondo de la caja, el aire que hay en la caja.
 ```html
 
 <!doctype html>
