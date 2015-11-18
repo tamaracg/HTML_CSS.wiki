@@ -28,5 +28,5 @@
 **O bien tambien podemos simplificarlo con:** 
 ```html
 
-p {padding: 10px 20px 5px 5px;}
+#estilo {padding: 10px 20px 5px 5px;}
 ```
