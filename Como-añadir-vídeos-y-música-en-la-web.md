@@ -1,6 +1,6 @@
 **Para añadir videos y música**
 Es necesario poner 3 formatos distintos por si tu navegador no lo tolera:
-html```
+```html
 
 <!doctype html>
 <html lang="en">
