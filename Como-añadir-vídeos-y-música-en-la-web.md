@@ -32,5 +32,5 @@ Es necesario poner 3 formatos distintos por si tu navegador no lo tolera:
 	</audio>
 </body>
 </html>
-**Con estos enlaces nos llevan directamente al video que queremos ver o a la musica que queremos escuchar.**
 ```
+**Con estos enlaces nos llevan directamente al video que queremos ver o a la musica que queremos escuchar.**
